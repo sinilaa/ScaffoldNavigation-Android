@@ -5,13 +5,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.padding
 import androidx.navigation.NavController
-import com.example.scaffold.ui.components.MainTopAppBar
+import fi.oamk.scaffoldnavigation.ui.components.MainTopAppBar
 
 @Composable
 fun MainScreen(navController: NavController) {
     Scaffold(
-        topBar = { MainTopAppBar("My app",navController) },
+        // Displays MainTopAppBar component at top with app title and action menu
+        topBar = { MainTopAppBar("My app", navController) },
     ) { innerPadding ->
-        Text(text="Home Screen",modifier = Modifier.padding(innerPadding))
+        // Displays home screen text and applies top bar padding to keep layout aligned
+        Text(text = "Home Screen", modifier = Modifier.padding(innerPadding))
     }
 }

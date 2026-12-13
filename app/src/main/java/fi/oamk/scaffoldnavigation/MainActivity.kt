@@ -8,16 +8,17 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.scaffold.ui.screens.ScaffoldApp
+import fi.oamk.scaffoldnavigation.ui.screens.ScaffoldApp
 import fi.oamk.scaffoldnavigation.ui.theme.ScaffoldNavigationTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-
         setContent {
-            ScaffoldTheme {
+            // Applies app theme colors and styles to child composables
+            ScaffoldNavigationTheme {
+                // Calls root composable that handles screen navigation and layouts
                 ScaffoldApp()
             }
         }

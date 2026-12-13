@@ -5,13 +5,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.layout.padding
 import androidx.navigation.NavController
-import com.example.scaffold.ui.components.ScreenTopBar
+import fi.oamk.scaffoldnavigation.ui.components.ScreenTopBar
 
 @Composable
 fun SettingsScreen(navController: NavController) {
     Scaffold(
-        topBar = { ScreenTopBar("Settings",navController) },
+        // Displays ScreenTopBar component at top with title Settings and back arrow
+        topBar = { ScreenTopBar("Settings", navController) },
     ) { innerPadding ->
-        Text(text="Settings Screen",modifier = Modifier.padding(innerPadding))
+        // Displays screen text and applies top bar padding to prevent content overlapping
+        Text(text = "Settings Screen", modifier = Modifier.padding(innerPadding))
     }
 }
